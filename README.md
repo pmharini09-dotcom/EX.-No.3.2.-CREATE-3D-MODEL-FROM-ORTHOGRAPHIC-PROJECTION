@@ -47,6 +47,8 @@ To create a 3D model from given orthographic projection.
 
 <img width="1600" height="774" alt="ex3 2d1" src="https://github.com/user-attachments/assets/f92bbb30-67d9-421f-8dbd-0ae64462bd11" />
 
+
+
 <img width="1600" height="739" alt="ex3 3d2" src="https://github.com/user-attachments/assets/a2051c40-5561-4e3a-9f17-40d7e7374f1a" />
 
 
